@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "rootDir": "SRC",
+    "outDir": "BUILD/out",
+    "sourceMap": true
+  },
+  "include": ["SRC/server/**/*.ts", "SRC/shared/**/*.ts", "SRC/database/**/*.ts", "SRC/config/**/*.ts"]
+}

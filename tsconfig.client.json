@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "lib": ["es2023", "dom", "dom.iterable"],
+    "types": [],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "noEmit": true
+  },
+  "include": ["SRC/client/src/**/*.ts", "SRC/client/src/**/*.d.ts", "SRC/admin/src/**/*.ts", "SRC/shared/**/*.ts"]
+}

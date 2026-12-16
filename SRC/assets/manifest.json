@@ -1,0 +1,1028 @@
+{
+ "generatedBy": "TOOLS/assets/convert.ts with JPEXS FFDec 26.4.0 and sharp",
+ "stage": {
+  "width": 550,
+  "height": 400,
+  "background": "#000000"
+ },
+ "assets": {
+  "flash/animals/dog-dragging-hand.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/animals_dog-dragging-hand_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/animals/dog-dragging-hand.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "animals/dog-dragging-hand.svg"
+  },
+  "flash/animals/rattler.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/animals/rattler.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "animals/rattler.svg"
+  },
+  "flash/background/background_1.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/background_background_1_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/background/background_1.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "background/background_1.svg"
+  },
+  "flash/background/background_2.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/background_background_2_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/background/background_2.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "background/background_2.svg"
+  },
+  "flash/background/background_3.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/background_background_3_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/background/background_3.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "background/background_3.svg"
+  },
+  "flash/background/background_4.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/background_background_4_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/background/background_4.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "background/background_4.svg"
+  },
+  "flash/background/background_5.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/background_background_5_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/background/background_5.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "background/background_5.svg"
+  },
+  "flash/background/background_7.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/background/background_7.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "background/background_7.svg"
+  },
+  "flash/background/background_celemony.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/background/background_celemony.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "background/background_celemony.svg"
+  },
+  "flash/background/background_church.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/background_background_church_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/background/background_church.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "background/background_church.svg"
+  },
+  "flash/bar.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/bar.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "bar.webp",
+   "fps": 12,
+   "frames": 6,
+   "loop": true
+  },
+  "flash/blank.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/blank.swf",
+   "license": "proton",
+   "kind": "blank",
+   "file": ""
+  },
+  "flash/chinese_takeout.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/chinese_takeout.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "chinese_takeout.svg"
+  },
+  "flash/closed.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/closed_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/closed.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "closed.webp",
+   "fps": 20,
+   "frames": 100,
+   "loop": true
+  },
+  "flash/hearse/hearse1.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/hearse/hearse1.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "hearse/hearse1.svg"
+  },
+  "flash/hearse/hearse2.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/hearse/hearse2.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "hearse/hearse2.svg"
+  },
+  "flash/hearse/hearse3.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/hearse/hearse3.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "hearse/hearse3.svg"
+  },
+  "flash/hearse/hearse4.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/hearse/hearse4.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "hearse/hearse4.svg"
+  },
+  "flash/morning_coffee.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/morning_coffee_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/morning_coffee.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "morning_coffee.webp",
+   "fps": 25,
+   "frames": 28,
+   "loop": false
+  },
+  "flash/mother/finger.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/mother/finger.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "mother/finger.webp",
+   "fps": 24,
+   "frames": 55,
+   "loop": false
+  },
+  "flash/mother/happy.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/mother_happy_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/mother/happy.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "mother/happy.svg"
+  },
+  "flash/mother/normal.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/mother/normal.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "mother/normal.svg"
+  },
+  "flash/music/music_fight.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/music_music_fight_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/music/music_fight.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "music/music_fight.svg"
+  },
+  "flash/music/music_sneak.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/music_music_sneak_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/music/music_sneak.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "music/music_sneak.svg"
+  },
+  "flash/people/churchguy_h.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/churchguy_h.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "people/churchguy_h.webp",
+   "fps": 20,
+   "frames": 60,
+   "loop": true
+  },
+  "flash/people/f_adult_2.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/f_adult_2.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/f_adult_2.svg"
+  },
+  "flash/people/f_adult.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/f_adult.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/f_adult.svg"
+  },
+  "flash/people/f_old_2.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/f_old_2.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/f_old_2.svg"
+  },
+  "flash/people/f_old.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/f_old.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/f_old.svg"
+  },
+  "flash/people/f_sexy.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/f_sexy.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/f_sexy.svg"
+  },
+  "flash/people/f_sexy2.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/f_sexy2.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/f_sexy2.svg"
+  },
+  "flash/people/f_teen_2.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/f_teen_2.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/f_teen_2.svg"
+  },
+  "flash/people/f_teen.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/f_teen.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/f_teen.svg"
+  },
+  "flash/people/jesus_happy.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/people_jesus_happy_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/people/jesus_happy.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "people/jesus_happy.webp",
+   "fps": 24,
+   "frames": 10,
+   "loop": false
+  },
+  "flash/people/m_adult_2.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_adult_2.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/m_adult_2.svg"
+  },
+  "flash/people/m_adult_3.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_adult_3.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/m_adult_3.svg"
+  },
+  "flash/people/m_adult_4.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_adult_4.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/m_adult_4.svg"
+  },
+  "flash/people/m_adult_u.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_adult_u.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/m_adult_u.svg"
+  },
+  "flash/people/m_adult.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_adult.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "people/m_adult.webp",
+   "fps": 20,
+   "frames": 90,
+   "loop": true
+  },
+  "flash/people/m_doctor.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_doctor.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/m_doctor.svg"
+  },
+  "flash/people/m_old_2.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_old_2.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "people/m_old_2.webp",
+   "fps": 20,
+   "frames": 130,
+   "loop": true
+  },
+  "flash/people/m_old_3.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_old_3.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/m_old_3.svg"
+  },
+  "flash/people/m_old_4.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_old_4.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/m_old_4.svg"
+  },
+  "flash/people/m_old_5.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_old_5.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/m_old_5.svg"
+  },
+  "flash/people/m_old_6.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_old_6.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "people/m_old_6.webp",
+   "fps": 20,
+   "frames": 90,
+   "loop": true
+  },
+  "flash/people/m_old.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_old.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/m_old.svg"
+  },
+  "flash/people/m_teen_2.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_teen_2.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/m_teen_2.svg"
+  },
+  "flash/people/m_teen.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/m_teen.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/m_teen.svg"
+  },
+  "flash/people/man_prowl.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/man_prowl.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/man_prowl.svg"
+  },
+  "flash/people/store_guy.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/store_guy.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/store_guy.svg"
+  },
+  "flash/people/yangsgirl.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/people/yangsgirl.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "people/yangsgirl.svg"
+  },
+  "flash/places/bank.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/places/bank.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/bank.svg"
+  },
+  "flash/places/creamation_oven.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/places/creamation_oven.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/creamation_oven.svg"
+  },
+  "flash/places/desk_enemy.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/places_desk_enemy_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/places/desk_enemy.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/desk_enemy.svg"
+  },
+  "flash/places/desk.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/places_desk_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/places/desk.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "places/desk.webp",
+   "fps": 20,
+   "frames": 30,
+   "loop": true
+  },
+  "flash/places/embalming-room.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/places_embalming-room_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/places/embalming-room.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/embalming-room.svg"
+  },
+  "flash/places/embalming-woman.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/places/embalming-woman.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/embalming-woman.svg"
+  },
+  "flash/places/fire.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/places_fire_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/places/fire.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/fire.svg"
+  },
+  "flash/places/funeral_enemy_police.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/places/funeral_enemy_police.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "places/funeral_enemy_police.webp",
+   "fps": 24,
+   "frames": 13,
+   "loop": true
+  },
+  "flash/places/funeral_enemy.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/places/funeral_enemy.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/funeral_enemy.svg"
+  },
+  "flash/places/funeral_home(black).swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/places/funeral_home(black).swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/funeral_home_black_.svg"
+  },
+  "flash/places/funeral_home(sucky).swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/places/funeral_home(sucky).swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/funeral_home_sucky_.svg"
+  },
+  "flash/places/funeral-ceremony.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/places_funeral-ceremony_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/places/funeral-ceremony.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/funeral-ceremony.svg"
+  },
+  "flash/places/funeral-ceremony2.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/places_funeral-ceremony2_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/places/funeral-ceremony2.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/funeral-ceremony2.svg"
+  },
+  "flash/places/hospital_ambulance.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/places_hospital_ambulance_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/places/hospital_ambulance.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/hospital_ambulance.svg"
+  },
+  "flash/places/hospital_desk.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/places_hospital_desk_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/places/hospital_desk.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/hospital_desk.svg"
+  },
+  "flash/places/hospital_room.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/places_hospital_room_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/places/hospital_room.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/hospital_room.svg"
+  },
+  "flash/places/palors.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/places_palors_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/places/palors.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/palors.svg"
+  },
+  "flash/places/psych.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/places_psych_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/places/psych.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/psych.svg"
+  },
+  "flash/places/store.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/places/store.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/store.svg"
+  },
+  "flash/places/yangs.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/places_yangs_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/places/yangs.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "places/yangs.svg"
+  },
+  "flash/ring/ring.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/ring_ring_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/Ring/ring.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "ring/ring.webp",
+   "fps": 20,
+   "frames": 85,
+   "loop": true
+  },
+  "flash/ring/ring&hand.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/ring_ring_hand_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/Ring/ring&hand.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "ring/ring_hand.webp",
+   "fps": 12,
+   "frames": 39,
+   "loop": true
+  },
+  "flash/stuff/battle_lose.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/stuff_battle_lose_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/stuff/battle_lose.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "stuff/battle_lose.svg"
+  },
+  "flash/stuff/fire_alarm.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/stuff/fire_alarm.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "stuff/fire_alarm.svg"
+  },
+  "flash/stuff/lockpick.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/stuff/lockpick.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "stuff/lockpick.svg"
+  },
+  "flash/stuff/lottery_lose.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/stuff_lottery_lose_1.mp3",
+     "license": "fq-only"
+    },
+    {
+     "file": "sounds/stuff_lottery_lose_2.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/stuff/lottery_lose.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "stuff/lottery_lose.webp",
+   "fps": 24,
+   "frames": 61,
+   "loop": false
+  },
+  "flash/stuff/lottery_win.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/stuff_lottery_win_1.mp3",
+     "license": "fq-only"
+    },
+    {
+     "file": "sounds/stuff_lottery_win_2.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/stuff/lottery_win.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "stuff/lottery_win.webp",
+   "fps": 24,
+   "frames": 61,
+   "loop": false
+  },
+  "flash/stuff/lotteryticket.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/stuff/lotteryticket.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "stuff/lotteryticket.svg"
+  },
+  "flash/stuff/money_bag_2.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/stuff_money_bag_2_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/stuff/money_bag_2.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "stuff/money_bag_2.webp",
+   "fps": 24,
+   "frames": 80,
+   "loop": true
+  },
+  "flash/stuff/money_bag.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/stuff_money_bag_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/stuff/money_bag.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "stuff/money_bag.webp",
+   "fps": 15,
+   "frames": 60,
+   "loop": false
+  },
+  "flash/stuff/padlock.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/stuff/padlock.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "stuff/padlock.svg"
+  },
+  "flash/stuff/question.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/stuff/question.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "stuff/question.webp",
+   "fps": 24,
+   "frames": 30,
+   "loop": true
+  },
+  "flash/stuff/red_rose.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/stuff/red_rose.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "stuff/red_rose.svg"
+  },
+  "flash/stuff/safe.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [],
+   "source": "flash/stuff/safe.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "stuff/safe.svg"
+  },
+  "flash/stuff/toilet.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/stuff_toilet_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/stuff/toilet.swf",
+   "license": "proton",
+   "kind": "image",
+   "file": "stuff/toilet.svg"
+  },
+  "flash/wait.swf": {
+   "width": 550,
+   "height": 400,
+   "sounds": [
+    {
+     "file": "sounds/wait_1.mp3",
+     "license": "fq-only"
+    }
+   ],
+   "source": "flash/wait.swf",
+   "license": "proton",
+   "kind": "animation",
+   "file": "wait.webp",
+   "fps": 25,
+   "frames": 145,
+   "loop": false
+  }
+ }
+}

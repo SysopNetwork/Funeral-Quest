@@ -1,0 +1,136 @@
+/* 26.12.15.3 06:48PM */
+/* Funeral Quest admin panel: a plain, dense operator tool with the game's wood-and-gold accents. */
+:root {
+  --bg: #17110b;
+  --panel: #231a11;
+  --panel-2: #2d2216;
+  --line: #4a3824;
+  --text: #f1e7d6;
+  --muted: #b9a68a;
+  --gold: #e8c060;
+  --gold-dark: #a77d34;
+  --danger: #e2574c;
+  --ok: #66c27a;
+  --focus: #ffd34d;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 system-ui, 'Segoe UI', Roboto, sans-serif; }
+a { color: var(--gold); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+button, input, select, textarea { font: inherit; }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; color: var(--gold); margin: 0 0 12px; }
+h1 { font-size: 1.5em; } h2 { font-size: 1.2em; } h3 { font-size: 1.05em; }
+
+.layout { display: grid; grid-template-columns: 200px 1fr; min-height: 100vh; }
+.nav { background: var(--panel); border-right: 1px solid var(--line); padding: 16px 0; display: flex; flex-direction: column; }
+.nav .brand { padding: 0 16px 14px; font-family: Georgia, serif; color: var(--gold); font-size: 1.15em; }
+.nav a { display: block; padding: 8px 16px; color: var(--text); text-decoration: none; border-left: 3px solid transparent; }
+.nav a:hover { background: var(--panel-2); }
+.nav a[aria-current='page'] { border-left-color: var(--gold); background: var(--panel-2); color: var(--gold); }
+.nav .who { margin-top: auto; padding: 12px 16px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9em; }
+.main { padding: 20px 24px 40px; max-width: 1200px; width: 100%; }
+
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+.grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+.stat { background: var(--panel-2); border-radius: 6px; padding: 10px 12px; }
+.stat .n { font-size: 1.6em; color: var(--gold); }
+.stat .l { color: var(--muted); font-size: 0.85em; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.spacer { flex: 1; }
+.muted { color: var(--muted); }
+.ok { color: var(--ok); } .bad { color: var(--danger); }
+
+button, .btn {
+  background: linear-gradient(#d9b46a, var(--gold-dark)); color: #2a1608; border: 1px solid #4a2e0e; border-radius: 5px;
+  padding: 6px 12px; cursor: pointer; font-weight: 600;
+}
+button.secondary { background: var(--panel-2); color: var(--text); border-color: var(--line); font-weight: normal; }
+button.danger { background: #6b1f18; color: #ffd9d0; border-color: var(--danger); }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+input, select, textarea { background: #120d08; color: var(--text); border: 1px solid var(--line); border-radius: 4px; padding: 6px 8px; }
+textarea { width: 100%; min-height: 80px; resize: vertical; }
+label { display: block; }
+.field { display: grid; grid-template-columns: minmax(160px, 260px) 1fr; gap: 6px 12px; align-items: center; padding: 6px 0; border-bottom: 1px solid #2f2417; }
+.field .help { grid-column: 2; color: var(--muted); font-size: 0.85em; }
+.field input[type='number'], .field input[type='text'], .field input[type='password'], .field select { width: min(320px, 100%); }
+.field.changed label { color: var(--gold); }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #2f2417; vertical-align: top; }
+th { color: var(--muted); font-weight: normal; font-size: 0.9em; }
+td.num, th.num { text-align: right; }
+tbody tr:hover { background: var(--panel-2); }
+.pill { display: inline-block; padding: 0 8px; border-radius: 10px; font-size: 0.8em; background: var(--panel-2); border: 1px solid var(--line); }
+.pill.on { border-color: var(--ok); color: var(--ok); }
+.pill.closed, .pill.banned { border-color: var(--danger); color: var(--danger); }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; font-size: 0.85em; color: var(--muted); }
+
+.toast { position: fixed; right: 16px; bottom: 16px; max-width: 420px; padding: 10px 14px; border-radius: 6px; background: var(--panel-2); border: 1px solid var(--line); box-shadow: 0 6px 20px rgba(0,0,0,.5); }
+.toast.error { border-color: var(--danger); color: #ffd9d0; }
+.toast.success { border-color: var(--ok); }
+
+/* Login: the game's logo, wood frame and parchment sheet, so the panel's front door matches the game. */
+.login { width: min(400px, 100%); margin: 0 auto; padding: 8vh 16px 32px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.login-logo-link { display: block; width: min(340px, 100%); transition: filter 0.15s; }
+.login-logo-link:hover { filter: brightness(1.12) drop-shadow(0 0 10px rgba(232, 192, 96, 0.35)); }
+.login-logo { width: 100%; height: auto; display: block; }
+.login-frame {
+  width: 100%; padding: 12px; background: linear-gradient(180deg, #8a5a28, #6b4219 30%, #4e2f10);
+  border: 5px solid #2a1608; border-radius: 30px 30px 12px 12px / 18px 18px 12px 12px;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.7), inset 0 2px 0 rgba(255, 220, 150, 0.25);
+}
+.login-sheet {
+  background: linear-gradient(160deg, #ecdcb0, #d8c18e 45%, #b79e68); color: #2a1a0a;
+  border-radius: 4px 4px 4px 18px; padding: 16px 18px 12px; box-shadow: 2px 3px 6px rgba(0, 0, 0, 0.5);
+}
+.login-sheet h1 { color: #5a3410; text-align: center; font-style: italic; margin-bottom: 14px; }
+.login-sheet label { margin-bottom: 12px; font-weight: 600; color: #3a2410; }
+.login-sheet input {
+  width: 100%; margin-top: 4px; padding: 8px 10px; font-size: 16px; color: #2a1a0a; background: #f7eed6;
+  border: 2px solid #6b4219; box-shadow: inset 0 2px 4px rgba(60, 35, 10, 0.3);
+}
+.login-sheet input:focus { background: #fffaea; border-color: #2a1608; }
+.login-sheet button { width: 100%; padding: 9px 12px; font-size: 1.05em; font-family: Georgia, serif; font-style: italic; }
+.login-sheet .bad { color: #9a1408; font-weight: 600; text-align: center; margin: 10px 0 0; }
+.login-sheet .bad:empty { display: none; }
+.login-foot { margin: 0; font-size: 0.9em; }
+.login-sheet .hint { margin: -4px 0 12px; font-size: 0.85em; color: #4a3018; }
+.login-sheet button.linklike { width: auto; display: block; margin: 8px auto 0; padding: 2px 6px; background: none; border: 0; box-shadow: none;
+  color: #5a3410; font-size: 0.9em; font-style: normal; text-decoration: underline; cursor: pointer; }
+
+/* two-factor and deletes */
+h3 { font-size: 1em; margin: 14px 0 4px; }
+pre.codes { color: var(--text); font-size: 1em; letter-spacing: 0.05em; background: var(--panel-2); border: 1px solid var(--line);
+  border-radius: 6px; padding: 8px 12px; margin: 8px 0; width: fit-content; user-select: all; }
+img.qr { display: block; width: 200px; height: 200px; margin: 8px 0; image-rendering: pixelated; border-radius: 4px; }
+.card.danger-zone { border-color: var(--danger); }
+.card.danger-zone h2 { color: var(--danger); }
+.bad:empty { display: none; }
+.nav .who a { padding: 4px 0; border-left: 0; }
+
+@media (max-width: 760px) {
+  .layout { grid-template-columns: 1fr; }
+  .nav { flex-direction: row; flex-wrap: wrap; padding: 8px; }
+  .nav .brand { width: 100%; padding: 4px 8px; }
+  .nav a { padding: 6px 10px; border-left: 0; border-bottom: 2px solid transparent; }
+  .nav a[aria-current='page'] { border-bottom-color: var(--gold); }
+  .nav .who { width: 100%; margin-top: 6px; padding: 6px 8px 0; }
+  .main { padding: 14px 12px 30px; }
+  .field { grid-template-columns: 1fr; }
+  .field .help { grid-column: 1; }
+  .hide-sm { display: none; }
+}
+.mt { margin-top: 10px; }
+.field input[type='checkbox'] { justify-self: start; width: 18px; height: 18px; }
+input:disabled, select:disabled, textarea:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* "A new version is ready" notice (SRC/shared/update-notice.ts). */
+.update-notice {
+  position: fixed; left: 16px; right: 16px; bottom: 16px; margin: 0 auto; z-index: 20; width: fit-content;
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 10px;
+  padding: 8px 10px 8px 16px; border: 1px solid var(--gold-dark); border-radius: 8px;
+  background: var(--panel-2); color: var(--text); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+}
+.update-notice span { flex: 1 1 14em; }
+.update-notice button.later { background: none; border-color: transparent; color: var(--muted); font-weight: normal; }

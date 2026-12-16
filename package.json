@@ -1,0 +1,50 @@
+{
+  "name": "funeral-quest",
+  "version": "1.0.0",
+  "description": "Funeral Quest modern edition - a rebuild of Seth A. Robinson's 2001 web-based BBS-style game.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=.env SRC/server/main.ts",
+    "start": "node --env-file-if-exists=.env BUILD/out/server/main.js",
+    "build": "tsc -p tsconfig.build.json && vite build && vite build -c vite.admin.config.ts && node -e \"require('fs').cpSync('SRC/assets','BUILD/out/assets',{recursive:true})\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.client.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "migrate": "tsx --env-file-if-exists=.env SRC/database/migrate.ts",
+    "seed:content": "tsx --env-file-if-exists=.env SRC/database/seed/seed-content.ts",
+    "db:migrate": "node --env-file-if-exists=.env BUILD/out/database/migrate.js",
+    "db:seed": "node --env-file-if-exists=.env BUILD/out/database/seed/seed-content.js",
+    "assets:convert": "tsx TOOLS/assets/convert.ts",
+    "dev:client": "vite",
+    "build:client": "vite build",
+    "admin:create": "tsx --env-file-if-exists=.env SRC/database/admin-create.ts",
+    "db:admin-create": "node --env-file-if-exists=.env BUILD/out/database/admin-create.js",
+    "admin:2fa-reset": "tsx --env-file-if-exists=.env SRC/database/admin-2fa-reset.ts",
+    "db:admin-2fa-reset": "node --env-file-if-exists=.env BUILD/out/database/admin-2fa-reset.js",
+    "dev:admin": "vite -c vite.admin.config.ts"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.5",
+    "@fastify/rate-limit": "^11.3.0",
+    "@fastify/static": "^10.1.12",
+    "@fastify/websocket": "^11.3.7",
+    "@node-rs/argon2": "^2.2.2",
+    "fastify": "^5.12.8",
+    "kysely": "^0.29.9",
+    "mysql2": "^3.24.6",
+    "qrcode-generator": "^2.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "sharp": "^0.35.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.2"
+  }
+}

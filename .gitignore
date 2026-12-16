@@ -1,0 +1,43 @@
+# Upstream reference clone (reproducible, read-only - see BUILDING.MD)
+/REFERENCE/
+
+# Original Flash sources: identical copies are in the upstream repository
+/OLD FLASH/
+
+# Private notes, hosting details and internal planning - never commit
+/PROJECT NOTES/
+/PROJECT_STATUS.MD
+/MEMORY.MD
+/DOCS/ADR/
+/DOCS/REQUIREMENTS.MD
+/DOCS/ROADMAP.MD
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+/BUILD/tmp/
+/BUILD/out/
+/BUILD/tools/
+*.tsbuildinfo
+coverage/
+dist-dev/
+
+# Release packages are built artifacts
+/DIST/*
+!/DIST/README.MD
+
+# Logs and OS cruft
+*.log
+logs/
+.DS_Store
+Thumbs.db
+
+# Local deploy target (server, user, key paths)
+/TOOLS/deploy.env
+
+# Python bytecode
+__pycache__/
